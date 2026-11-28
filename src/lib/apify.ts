@@ -54,7 +54,6 @@ export async function scrapeTikTok(
     shouldDownloadMusicCovers: false,
     shouldDownloadSlideshowImages: true,
     shouldDownloadVideos: false,
-    videoKvStoreIdOrName: 'TikTokStorage',
   };
 
   const url = `https://api.apify.com/v2/acts/${ACTOR_ID}/run-sync-get-dataset-items?token=${token}`;
